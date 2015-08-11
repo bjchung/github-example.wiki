@@ -10,5 +10,5 @@ This repo was created;
 
 ## How to Contribute
 
-How you could contribute to this project. 
+How you could contribute to this [project](https://github.com/bjchung/github-example/wiki/How-to-Contribute).
 
