@@ -8,3 +8,7 @@ This repo was created;
 * To show issues
 * To show wiki's
 
+## How to Contribute
+
+How you could contribute to this project. 
+
