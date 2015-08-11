@@ -1,1 +1,0 @@
-El meu projecte consta d'un local on ofereix serveis de restauració per a la clientela i eSports on-line amb retransmisió del campeonat. Aquest local estara obert de dimarts a diumenge. Estara situat a prop d'instituts ja que és el tipus de clients que més si aproximen a aquest tipus de negoci. 
